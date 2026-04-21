@@ -1,0 +1,18 @@
+[
+  {
+    "name": "Glassify",
+    "description": "A fluid glassmorphic Spicetify theme with transparency, blur, and a sleek modern design.",
+    "preview": "assets/images/base.png",
+    "readme": "README.md",
+    "usercss": "https://spicetify-glassify.sanooj.uk/spice/user.css",
+    "schemes": "https://spicetify-glassify.sanooj.uk/spice/colors.ini",
+    "include": ["https://spicetify-glassify.sanooj.uk/spice/theme.js"],
+    "authors": [
+      {
+        "name": "Sachu",
+        "url": "https://github.com/sanoojes"
+      }
+    ],
+    "tags": ["glass", "modern", "fluid", "transparent", "blur"]
+  }
+]

@@ -1,0 +1,166 @@
+{
+    "remote.SSH.remotePlatform": {
+        "*.gitpod.io": "linux"
+    },
+    "remote.SSH.connectTimeout": 60,
+    "terminal.integrated.persistentSessionReviveProcess": "onExitAndWindowClose",
+    "jupyter.enableExtendedPythonKernelCompletions": true,
+    "python.analysis.autoImportCompletions": true,
+    "python.terminal.activateEnvInCurrentTerminal": true,
+    "terminal.integrated.defaultProfile.osx": "zsh",
+    "[sql]": {
+        "editor.defaultFormatter": "inferrinizzard.prettier-sql-vscode"
+    },
+    "git.autofetch": true,
+    "workbench.colorCustomizations": {},
+    "git.confirmSync": false,
+    "git.enableSmartCommit": true,
+    "workbench.editorAssociations": {
+        "*.copilotmd": "vscode.markdown.preview.editor",
+        "*.md": "default",
+        "file:/**/*.csv": "jupyter-data-wrangler",
+        "*.pdf": "pdf.preview",
+        "*.csv": "cweijan.officeViewer",
+        "file:/**/*.parquet": "jupyter-data-wrangler"
+    },
+    "python.defaultInterpreterPath": "/opt/homebrew/bin/python3",
+    "workbench.secondarySideBar.defaultVisibility": "hidden",
+    "jupyter.askForKernelRestart": false,
+    "github.copilot.nextEditSuggestions.enabled": true,
+    "gitlens.ai.model": "vscode",
+    "gitlens.ai.vscode.model": "copilot:gpt-4.1",
+    "workbench.colorTheme": "Catppuccin Latte",
+    "workbench.iconTheme": "catppuccin-latte",
+    "github.copilot.enable": {
+        "*": true,
+        "plaintext": false,
+        "scminput": false,
+        "latex": true,
+        "markdown": true
+    },
+    "workbench.editor.enablePreview": false,
+    "workbench.productIconTheme": "material-symbols-rounded",
+    "notebook.lineNumbers": "on",
+    "lldb.suppressUpdateNotifications": true,
+    "editor.fontFamily": "'JetBrains Mono', Menlo, Monaco, 'Courier New', monospace",
+    "terminal.integrated.fontLigatures.enabled": true,
+    "editor.fontLigatures": true,
+    "explorer.sortOrder": "default",
+    "chat.tools.urls.autoApprove": {
+        "https://code.visualstudio.com": true,
+        "https://github.com/microsoft/vscode/wiki/*": true,
+        "https://*.parthiv.co.uk": {
+            "approveRequest": false,
+            "approveResponse": true
+        },
+        "https://pypi.org/project/stravavis": {
+            "approveRequest": false,
+            "approveResponse": true
+        },
+        "https://github.com/marcusvolz/strava_py": {
+            "approveRequest": false,
+            "approveResponse": true
+        },
+        "https://pypi.org": true,
+        "https://*.redoc.ly": true,
+        "https://t212public-api-docs.redoc.ly": true,
+        "https://asoftmurmur.com": true
+    },
+    "workbench.preferredDarkColorTheme": "Catppuccin Macchiato",
+    "chat.tools.terminal.autoApprove": {
+        "/^cd '/Users/martinhe/Workspaces/bayes-business-school/Year 2/BA2200_predictive_analytics/coursework/group' && command -v pdftotext >/dev/null 2>&1 && pdftotext 'Predictive Analytics Group Project\\.pdf' - \\| head -n 220 \\|\\| echo 'pdftotext not available'$/": {
+            "approve": true,
+            "matchCommandLine": true
+        }
+    },
+    "chat.viewSessions.orientation": "stacked",
+    "supermaven.enable": {
+        "*": false
+    },
+    "workbench.preferredLightColorTheme": "Catppuccin Latte",
+    "vscode-modernized.autoApplyTheme": false,
+    "frosted-glass-theme.fakeMica.enabled": true,
+    "latex-workshop.latex.build.forceRecipeUsage": false,
+    "application.shellEnvironmentResolutionTimeout": 100,
+    // "latex-workshop.latex.tools": [
+    //     {
+    //         "name": "xelatex",
+    //         "command": "/Library/TeX/texbin/xelatex",
+    //         "args": [
+    //             "-synctex=1",
+    //             "-interaction=nonstopmode",
+    //             "-file-line-error",
+    //             "%DOC%"
+    //         ],
+    //         "env": {}
+    //     }
+    // ],
+    // "terminal.integrated.env.osx": {
+    // "PATH": "/Library/TeX/texbin:/usr/local/bin:/usr/bin:/bin:/usr/sbin:/sbin:${env:PATH}"
+    // },
+    // "latex-workshop.view.pdf.viewer": "tab"
+    "latex-workshop.latex.tools": [
+        {
+            "name": "xelatex",
+            "command": "/Library/TeX/texbin/xelatex",
+            "args": [
+                "-synctex=1",
+                "-interaction=nonstopmode",
+                "-file-line-error",
+                "%DOC%"
+            ]
+        },
+        {
+            "name": "latexmk",
+            "command": "/Library/TeX/texbin/latexmk",
+            "args": [
+                "-synctex=1",
+                "-interaction=nonstopmode",
+                "-file-line-error",
+                "-pdf",
+                "-xe",
+                "%DOC%"
+            ]
+        }
+    ],
+    "latex-workshop.latex.recipes": [
+        {
+            "name": "xelatex ➞",
+            "tools": [
+                "xelatex"
+            ]
+        },
+        {
+            "name": "latexmk ➞",
+            "tools": [
+                "latexmk"
+            ]
+        }
+    ],
+    "terminal.integrated.env.osx": {
+        "PATH": "/Library/TeX/texbin:/usr/local/bin:/usr/bin:/bin:/usr/sbin:/sbin:${env:PATH}"
+    },
+    "latex-workshop.latex.autoBuild.run": "onSave",
+    "github.copilot.nextEditSuggestions.eagerness": "high",
+    "telemetry.telemetryLevel": "off",
+    "latex-workshop.view.outline.sections": [
+        "part",
+        "chapter",
+        "section",
+        "subsection",
+        "subsubsection",
+        "subsubsubsection"
+    ],
+    "workbench.activityBar.compact": true,
+    "workbench.activityBar.location": "top",
+    "window.autoDetectColorScheme": true,
+    "vscode-modernized.ui.borderRadius": "0.8rem",
+    "http.systemCertificatesNode": true,
+    "geminicodeassist.project": "micro-xerocopy-4mm91",
+    "claudeCode.preferredLocation": "panel",
+    "diffEditor.codeLens": true,
+    "markdown-preview-enhanced.previewTheme": "atom-light.css",
+    "apc.imports": [
+        "file:///Users/martinhe/Documents/Scripts/awesome-vscode.css"
+    ]
+}
