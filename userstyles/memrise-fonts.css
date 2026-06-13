@@ -1,0 +1,91 @@
+/* === FIGTREE (LATIN & CYRILLIC) REGULAR === */
+    @font-face {
+        font-family: 'MemriseCustomFont';
+        src: local('Figtree'), local('Figtree-Regular'), local('Figtree Regular');
+        font-weight: normal;
+        font-style: normal;
+        unicode-range: U+0000-007F, U+0080-00FF, U+0100-024F, U+0400-04FF, U+0500-052F;
+    }
+
+    /* === FIGTREE (LATIN & CYRILLIC) BOLD === */
+    @font-face {
+        font-family: 'MemriseCustomFont';
+        src: local('Figtree-Bold'), local('Figtree Bold');
+        font-weight: bold;
+        font-style: normal;
+        unicode-range: U+0000-007F, U+0080-00FF, U+0100-024F, U+0400-04FF, U+0500-052F;
+    }
+
+    /* === GREEK & ANCIENT GREEK (POLYTONIC) === */
+    @font-face {
+        font-family: 'MemriseCustomFont';
+        /* Order of priority: GFS Porson, KadmosU, Arial, serif */
+        src: local('GFS Porson'), local('GFSPorson'), local('GFSPorson-Regular'),
+             local('KadmosU'), local('KadmosU Regular'), local('KadmosU-Regular'), local('Kadmos Unicode'),
+             local('Arial'), local('ArialMT'),
+             local('Georgia'), local('Times New Roman'), serif !important;
+        font-weight: normal;
+        font-style: normal;
+        /* Greek and Coptic (U+0370-03FF), Greek Extended/Polytonic (U+1F00-1FFF) */
+        unicode-range: U+0370-03FF, U+1F00-1FFF;
+    }
+
+    @font-face {
+        font-family: 'MemriseCustomFont';
+        /* Bold variant lookups */
+        src: local('GFS Porson'), local('GFSPorson'), 
+             local('KadmosU'), local('KadmosU Regular'), local('Kadmos Unicode'),
+             local('Arial Bold'), local('Arial-BoldMT'),
+             local('Georgia-Bold'), local('Times New Roman Bold'), serif !important;
+        font-weight: bold;
+        font-style: normal;
+        unicode-range: U+0370-03FF, U+1F00-1FFF;
+    }
+
+
+    /* === SIMPLIFIED CHINESE === */
+    @font-face {
+        font-family: 'MemriseCustomFont';
+        src: local('Resource Han Rounded SC'), local('Resource Han Rounded SC Regular');
+        unicode-range: U+4E00-9FFF;
+    }
+
+    /* === TRADITIONAL CHINESE === */
+    @font-face {
+        font-family: 'MemriseCustomFont';
+        src: local('Resource Han Rounded TC'), local('Resource Han Rounded TC Regular');
+        unicode-range: U+3100-312F, U+F900-FAFF;
+    }
+
+    /* === JAPANESE === */
+    @font-face {
+        font-family: 'MemriseCustomFont';
+        src: local('Resource Han Rounded J'), local('Resource Han Rounded J Regular');
+        unicode-range: U+3040-309F, U+30A0-30FF, U+1B000-1B0FF;
+    }
+
+    /* === KOREAN === */
+    @font-face {
+        font-family: 'MemriseCustomFont';
+        src: local('Resource Han Rounded K'), local('Resource Han Rounded K Regular');
+        unicode-range: U+1100-11FF, U+AC00-D7AF;
+    }
+
+    /* === FALLBACK (INTER) === */
+    @font-face {
+        font-family: 'MemriseCustomFont';
+        src: local('Inter'), local('Inter Regular'), local('Inter-Regular');
+        font-weight: normal;
+    }
+    @font-face {
+        font-family: 'MemriseCustomFont';
+        src: local('Inter-Bold'), local('Inter Bold');
+        font-weight: bold;
+    }
+
+    /* Universal UI Override rules */
+    body, input, button, select, textarea, 
+    div, span, p, a, h1, h2, h3, h4, h5, h6,
+    [class*="text"], [class*="word"], [class*="Question"] {
+        font-family: 'MemriseCustomFont', Inter, sans-serif !important;
+    }
